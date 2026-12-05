@@ -16,7 +16,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: '24'
           cache: pnpm
@@ -228,7 +228,7 @@ jobs:
     # merges come from pull requests; on push it is skipped and gates nothing.
     if: always() && github.event_name == 'pull_request'
     steps:
-      - uses: nanohype/.github/actions/merge-gate@3faca5e05e1ad79713e2bb392904642317079a1c # main
+      - uses: nanohype/.github/actions/merge-gate@c91cd6ff2320d43c1d044aede8f29b8b23ed5d9f # main
         with:
           needs: ${{ toJSON(needs) }}
           gate-job-id: merge-gate
