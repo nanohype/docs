@@ -228,7 +228,7 @@ jobs:
     # merges come from pull requests; on push it is skipped and gates nothing.
     if: always() && github.event_name == 'pull_request'
     steps:
-      - uses: nanohype/.github/actions/merge-gate@04dccffbf36adbe644f9f4b98f28b205f207a62e # main
+      - uses: nanohype/.github/actions/merge-gate@e0467fa94ffcf3a85d9edc690b1fdbdb54ba9f80 # main
         with:
           needs: ${{ toJSON(needs) }}
           gate-job-id: merge-gate
