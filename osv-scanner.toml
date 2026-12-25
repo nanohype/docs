@@ -41,3 +41,81 @@ resolve a css-select major svgo never agreed to (pnpm-workspace.yaml's rule).
 svgo parses the selectors in this site's own SVGs at build time; no selector
 from outside the repo reaches it, and the advisories need a hostile one.
 """
+
+[[IgnoredVulns]]
+id = "GHSA-42h4-gpjh-8xhf"
+effectiveUntil = 2027-01-14T00:00:00Z
+reason = """
+many nodes from deeply nested or wide documents make removeSubsets() slow.
+domutils is fixed only in 4.1.0, and its one path pins 3.x: svgo 4.1.0
+(reached through astro 7.4) declares css-select ^6.0.0, and css-select 6
+declares domutils ^3.2.2. Overriding past that range would resolve a domutils
+major css-select never agreed to (pnpm-workspace.yaml's rule).
+astro runs svgo only for a site that configures its SVG optimizer, and
+astro.config.mjs configures none, so no document reaches this code.
+"""
+
+[[IgnoredVulns]]
+id = "GHSA-5pwf-qwq7-cwxj"
+effectiveUntil = 2027-01-14T00:00:00Z
+reason = """
+deeply nested documents overflow the call stack in the find functions.
+domutils is fixed only in 4.1.0, and its one path pins 3.x: svgo 4.1.0
+(reached through astro 7.4) declares css-select ^6.0.0, and css-select 6
+declares domutils ^3.2.2. Overriding past that range would resolve a domutils
+major css-select never agreed to (pnpm-workspace.yaml's rule).
+astro runs svgo only for a site that configures its SVG optimizer, and
+astro.config.mjs configures none, so no document reaches this code.
+"""
+
+[[IgnoredVulns]]
+id = "GHSA-67qx-9g9r-35qr"
+effectiveUntil = 2027-01-14T00:00:00Z
+reason = """
+nested feed items multiply media objects in getFeed().
+domutils is fixed only in 4.1.0, and its one path pins 3.x: svgo 4.1.0
+(reached through astro 7.4) declares css-select ^6.0.0, and css-select 6
+declares domutils ^3.2.2. Overriding past that range would resolve a domutils
+major css-select never agreed to (pnpm-workspace.yaml's rule).
+astro runs svgo only for a site that configures its SVG optimizer, and
+astro.config.mjs configures none, so no document reaches this code.
+"""
+
+[[IgnoredVulns]]
+id = "GHSA-f3vc-4w2g-4762"
+effectiveUntil = 2027-01-14T00:00:00Z
+reason = """
+deeply nested documents overflow the call stack during text extraction.
+domutils is fixed only in 4.1.0, and its one path pins 3.x: svgo 4.1.0
+(reached through astro 7.4) declares css-select ^6.0.0, and css-select 6
+declares domutils ^3.2.2. Overriding past that range would resolve a domutils
+major css-select never agreed to (pnpm-workspace.yaml's rule).
+astro runs svgo only for a site that configures its SVG optimizer, and
+astro.config.mjs configures none, so no document reaches this code.
+"""
+
+[[IgnoredVulns]]
+id = "GHSA-pvqx-4ghw-x6gp"
+effectiveUntil = 2027-01-14T00:00:00Z
+reason = """
+comparing the positions of deeply nested nodes takes quadratic time.
+domutils is fixed only in 4.1.0, and its one path pins 3.x: svgo 4.1.0
+(reached through astro 7.4) declares css-select ^6.0.0, and css-select 6
+declares domutils ^3.2.2. Overriding past that range would resolve a domutils
+major css-select never agreed to (pnpm-workspace.yaml's rule).
+astro runs svgo only for a site that configures its SVG optimizer, and
+astro.config.mjs configures none, so no document reaches this code.
+"""
+
+[[IgnoredVulns]]
+id = "GHSA-qx47-vpjg-465w"
+effectiveUntil = 2027-01-14T00:00:00Z
+reason = """
+deeply nested documents make find() and findAll() take quadratic time.
+domutils is fixed only in 4.1.0, and its one path pins 3.x: svgo 4.1.0
+(reached through astro 7.4) declares css-select ^6.0.0, and css-select 6
+declares domutils ^3.2.2. Overriding past that range would resolve a domutils
+major css-select never agreed to (pnpm-workspace.yaml's rule).
+astro runs svgo only for a site that configures its SVG optimizer, and
+astro.config.mjs configures none, so no document reaches this code.
+"""
